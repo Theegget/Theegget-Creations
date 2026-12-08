@@ -165,3 +165,26 @@ h1 {
     transition-duration: .01ms !important;
   }
 }
+
+/* Personal homepage */
+.welcome {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  gap: 16px;
+}
+.profile-picture {
+  width: 144px;
+  height: 144px;
+  object-fit: cover;
+  border-radius: 50%;
+  image-rendering: pixelated;
+  margin-bottom: 12px;
+}
+.welcome p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.5;
+}
+.welcome a { color: #f4f4f4; text-underline-offset: 3px; }
+.welcome a:hover { color: #c4c4c4; }
